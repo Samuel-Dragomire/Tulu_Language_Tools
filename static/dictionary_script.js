@@ -1,14 +1,19 @@
 function searchWord() {
   const input = document.getElementById('wordInput').value;
 
-  fetch('/search', {
+  fetch('/dictionary/search', {
       method: 'POST',
       headers: {
           'Content-Type': 'application/json',
       },
       body: JSON.stringify({ word: input }),
   })
-  .then(response => response.json())
+  .then(response => {
+      if (!response.ok) {
+          throw new Error(`HTTP error! status: ${response.status}`);
+      }
+      return response.json();
+  })
   .then(data => {
       const resultDiv = document.getElementById('result');
       let output = "";
@@ -34,6 +39,10 @@ function searchWord() {
       }
 
       resultDiv.innerHTML = output;
+  })
+  .catch(error => {
+      console.error('Error:', error);
+      document.getElementById('result').innerHTML = '<strong>An error occurred while searching. Please try again later.</strong>';
   });
 }
 
