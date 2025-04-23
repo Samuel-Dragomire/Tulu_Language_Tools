@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulu Webapp</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='dictionary_styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='trans_styles.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('dictionary.index') }}">Dictionary</a>
+        <a href="{{ url_for('transliteration.transliteration_home') }}">Transliteration</a>
+    </nav>
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

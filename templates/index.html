@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <h1>Welcome to the Tulu Webapp</h1>
+    <p>Explore the following features:</p>
+    <ul>
+        <li><a href="{{ url_for('dictionary.index') }}">Dictionary</a> - Search for Tulu words and their meanings.</li>
+        <li><a href="{{ url_for('transliteration.transliteration_home') }}">Transliteration</a> - Convert text between Kannada, Tulu, and Latin scripts.</li>
+    </ul>
+</div>
+{% endblock %}

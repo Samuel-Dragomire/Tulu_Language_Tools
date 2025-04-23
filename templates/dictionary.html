@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <h1 id="page_title">Pure Dravida Tulu Word Search</h1>
+    <h2>ದ್ರಾವಿಡ ತುಳು ಸೊಲ್ಲ್ ನಾಡ್ಲೆ</h2>
+    
+    <div class="search-container">
+        <input type="text" id="wordInput" placeholder="Enter English word here">
+        <button onclick="searchWord()">Search</button>
+    </div>
+    
+    <div id="result"></div>
+</div>
+
+<script src="{{ url_for('static', filename='dictionary_script.js') }}"></script>
+{% endblock %}
+
