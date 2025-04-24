@@ -27,9 +27,17 @@ window.onload = function() {
 
     // Change placeholder every how many seconds
     setInterval(changePlaceholder, 2000);
+
+    // Add event listener for ENTER key
+    textarea.addEventListener("keydown", function(event) {
+        if (event.key === "Enter") {
+            event.preventDefault(); // Prevent default behavior
+            transliterate(); // Call the transliterate function
+        }
+    });
 };
 
 document.addEventListener("DOMContentLoaded", () => {
     const textElement = document.getElementById("outputText");
     textElement.innerHTML = textElement.innerHTML.replace(/J/g, '<span class="special">J</span>');
-  });
+});
