@@ -20,5 +20,37 @@
     <div class="container">
         {% block content %}{% endblock %}
     </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const logo = document.querySelector(".navbar-logo");
+
+            logo.addEventListener("click", function() {
+                // Easter egg: Rotate the logo
+                logo.style.transition = "transform 1s ease";
+                logo.style.transform = "rotate(360deg)";
+
+                // Reset the rotation after the animation
+                setTimeout(() => {
+                    logo.style.transform = "rotate(0deg)";
+                }, 1000);
+
+                // Display the eru.gif
+                const gif = document.createElement("img");
+                gif.src = "{{ url_for('static', filename='eru.gif') }}";
+                gif.alt = "Eru Gif";
+                gif.style.position = "fixed";
+                gif.style.top = "50%";
+                gif.style.left = "50%";
+                gif.style.transform = "translate(-50%, -50%)";
+                gif.style.zIndex = "1000";
+                document.body.appendChild(gif);
+
+                // Hide the gif after one cycle (assuming the gif duration is 3 seconds)
+                setTimeout(() => {
+                    document.body.removeChild(gif);
+                }, 2000);
+            });
+        });
+    </script>
 </body>
 </html>
