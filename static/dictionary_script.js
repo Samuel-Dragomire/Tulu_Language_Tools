@@ -46,3 +46,10 @@ function searchWord() {
   });
 }
 
+document.getElementById("wordInput").addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        event.preventDefault(); // Prevent default form submission (if applicable)
+        searchWord(); // Call the search function
+    }
+});
+

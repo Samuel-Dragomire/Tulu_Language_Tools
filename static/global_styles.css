@@ -1,0 +1,110 @@
+/* Define the custom font */
+@font-face {
+    font-family: 'TULUSRI';
+    src: url('TULUSRI.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Page title */
+#page_title {
+    font-family: 'Baloo Tamma 2', system-ui;
+    text-align: center;
+    color: #d42121;
+    margin-bottom: 0px;
+    font-size: 2.5em;
+}
+
+/* Subtitle styling */
+h2 {
+    font-family: 'Baloo Tamma 2', system-ui;
+    text-align: center;
+    color: #d42121b7;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+/* Layout container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* List styling */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+ul li {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #d42121;
+    font-weight: bold;
+}
+
+ul li a:hover {
+    color: #b41b1b;
+    text-decoration: underline;
+}
+
+/* Navigation bar styling */
+nav {
+    display: flex;
+    align-items: center;
+    background-color: #d42121;
+    padding: 10px 20px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-grow: 1; /* Push the links to the right */
+}
+
+/* Navbar logo styling */
+.navbar-logo {
+    height: 40px; /* Adjust the height as needed */
+    margin-right: 20px;
+    vertical-align: middle;
+}
+
+.navbar li {
+    display: inline;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #b41b1b;
+}

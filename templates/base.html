@@ -6,12 +6,16 @@
     <title>Tulu Webapp</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='dictionary_styles.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='trans_styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='global_styles.css') }}">
 </head>
 <body>
     <nav>
-        <a href="{{ url_for('home') }}">Home</a>
-        <a href="{{ url_for('dictionary.index') }}">Dictionary</a>
-        <a href="{{ url_for('transliteration.transliteration_home') }}">Transliteration</a>
+        <img src="{{ url_for('static', filename='Tuluta_kodi.svg') }}" alt="Tulunad Kodi" class="navbar-logo">
+        <ul class="navbar">
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('dictionary.index') }}">Dictionary</a></li>
+            <li><a href="{{ url_for('transliteration.transliteration_home') }}">Transliteration</a></li>
+        </ul>
     </nav>
     <div class="container">
         {% block content %}{% endblock %}
